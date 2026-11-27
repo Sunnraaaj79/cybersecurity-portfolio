@@ -1,88 +1,33 @@
-# Cybersecurity Portfolio
+Cybersecurity Portfolio — Sunraj Kamble
+Electrical Engineering graduate building a career in cybersecurity, with a current focus on entry-level Security Operations Centre (SOC) and defensive security roles.
 
-Hi, I'm Sunraj Kamble, an Electrical Engineering graduate transitioning into Cybersecurity.
+This repository documents certifications, guided cybersecurity labs, security-audit work, and engineering projects. Training exercises are identified as learning activities and are not presented as professional SOC experience.
+Profiles
+- TryHackMe profile
+- LinkedIn
+Portfolio contents
+Section	Description
+[TryHackMe Pre Security](tryhackme/pre-security.md)	Foundational computer, operating-system, networking, web, and cybersecurity learning
+[TryHackMe Cyber Security 101](tryhackme/cyber-security-101.md)	Completed learning path: 49 rooms; certificate dated 26 November 2026 (45h 23m)
+[Security Audits](security-audits/)	Security audit documentation and supporting evidence
+[Certifications](certifications/)	Selected cybersecurity and technical credentials
 
-This repository documents my hands-on cybersecurity learning, labs, security assessments, and practical projects.
 
-## Current Focus
-
-- Cybersecurity Fundamentals
-- Networking Fundamentals
-- Linux Fundamentals
-- Security Auditing
-- Security Operations Fundamentals
-
-## Learning Path
-
-### Certifications & Courses
-
-- Google Cybersecurity Professional Certificate — In Progress
+Certifications and training
+- Google Cybersecurity Professional Certificate — 2026
+- Fortinet Certified Fundamentals in Cybersecurity — 2026
+- Cisco Introduction to Cybersecurity — 2026
 - IBM Cybersecurity Fundamentals — Completed
 - IBM Data Fundamentals — Completed
-- Cisco Introduction to Cybersecurity — Completed
-- Fortinet Certified Fundamentals in Cybersecurity — Completed
-
-### Hands-on Practice
-
 - TryHackMe Pre Security — Completed
-- Security Audit — Completed
-- Cybersecurity labs and practical exercises — Ongoing
-
-## TryHackMe
-
-### Pre Security Path — Completed
-
-Completed the TryHackMe Pre Security learning path, building foundational knowledge across computers, operating systems, software, networking, web technologies, and cybersecurity.
-
-**Key areas covered:**
-
-- Computer fundamentals and client-server architecture
-- Windows and Linux fundamentals
-- Linux and Windows command-line interfaces
-- Operating system security
-- Python and JavaScript basics
-- SQL and databases
-- Networking fundamentals and the OSI model
-- Packets, frames, LANs and network devices
-- DNS and HTTP
-- How websites work
-- CIA Triad
-- Cryptography fundamentals
-- Offensive and defensive security concepts
-
-**Hands-on practice included:**
-
-- Linux CLI exercises
-- Windows CLI exercises
-- Networking fundamentals labs
-- DNS and HTTP exercises
-- Basic offensive security exercises
-- Basic defensive security exercises
-
-**Status:** Completed
-
-## Portfolio Projects
-
-| Project | Description | Status |
-|---|---|---|
-| Security Audit | Security audit based on a simulated organization | Completed |
-| TryHackMe Pre Security | Foundational cybersecurity labs and hands-on exercises | Completed |
-| Google Cybersecurity Labs | Practical exercises from Google Cybersecurity Certificate | In Progress |
-
-## Skills
-
-- Cybersecurity Fundamentals
-- Networking Fundamentals
-- Linux
-- Security Auditing
-- Threat Identification
-- Security Controls
-- Risk Assessment
-
-## Certifications
-
-Certificates and credentials will be documented as I progress through my cybersecurity learning path.
-
----
-
-**Goal:** Build practical cybersecurity skills and transition into an entry-level cybersecurity/SOC role.
+- TryHackMe Cyber Security 101 — Completed 26 November 2026
+Current focus
+- SOC operations and security monitoring fundamentals
+- Network traffic and log analysis
+- Incident response and digital forensics fundamentals
+- Defensive security controls and vulnerability concepts
+Contact
+- Email: kamblesunraj@gmail.com
+- LinkedIn: https://linkedin.com/in/sunrajkamble
+- GitHub: https://github.com/Sunnraaaj79/cybersecurity-portfolio
+- TryHackMe: https://tryhackme.com/p/kamblesunraj
