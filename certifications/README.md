@@ -7,4 +7,4 @@
 | NSE 1 – Getting Started in Cybersecurity      | Fortinet  | Completed   |
 | Google Cybersecurity Professional Certificate | Google    | Completed   |
 | TryHackMe Pre Security                        | TryHackMe | Completed   |
-| TryHackMe Sec 101                             | TryHackMe | In Progress |
+| TryHackMe Sec 101                             | TryHackMe | Completed   |
