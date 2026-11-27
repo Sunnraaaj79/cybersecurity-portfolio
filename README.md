@@ -1,4 +1,3 @@
-[README (2).md](https://github.com/user-attachments/files/35507943/README.2.md)
 # Cybersecurity Portfolio — Sunraj Kamble
 
 Electrical Engineering graduate building a career in cybersecurity, with a current focus on entry-level Security Operations Centre (SOC) and defensive security roles.
